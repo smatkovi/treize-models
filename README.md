@@ -1,6 +1,6 @@
 # treize-models
 
-The language model that [Treize](https://github.com/smatkovi/treize), a
+The language model that Treize, a
 French-learning app for one learner, downloads on first use. The app reads
 `manifest.json`, picks the best-ranked model whose memory need the phone
 meets and whose size fits, fetches the parts from the release, checks each
