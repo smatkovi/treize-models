@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "name": "gemma-4-E2B-it-qat-UD-Q4_K_XL",
+      "title": "Gemma 4 E2B (Q4_K_XL)",
+      "rank": 1,
+      "min_ram_mb": 5400,
+      "cpu": [
+        "dotprod",
+        "fp16"
+      ],
+      "size": 2620371200,
+      "sha256": "e531007218dfab990486a5de7676a6932d6ea8dea233d1f698d7c21cf8a16889",
+      "urls": [
+        "https://github.com/smatkovi/treize-models/releases/download/v1/gemma-4-E2B-it-qat-UD-Q4_K_XL-00001-of-00002.gguf",
+        "https://github.com/smatkovi/treize-models/releases/download/v1/gemma-4-E2B-it-qat-UD-Q4_K_XL-00002-of-00002.gguf"
+      ],
+      "sizes": [
+        1913709088,
+        706662112
+      ],
+      "sha256s": [
+        "d413d917a6fa8f190509e6c050826c8f89c726a69a750af5d1089c22268ff3c4",
+        "d39ac24f99d5b93519afee5a2fa7777d07f7e3d59a503800ee66e65eb4c52e10"
+      ],
+      "template": "gemma4",
+      "thinking_token": "<|channel>",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/unsloth/gemma-4-E2B-it-qat-GGUF",
+      "base": "https://huggingface.co/google/gemma-4-E2B-it"
+    }
+  ],
+  "ears": [
+    {
+      "name": "phonemizer-en-q4",
+      "title": "English phonemizer (wav2vec2, 4 bit)",
+      "rank": 1,
+      "min_ram_mb": 1500,
+      "size": 89751639,
+      "sha256": "fabed61bd045cebb0e4ead2acfe154ec0ea46e3c66b2fca61ee4dab0c5e44e93",
+      "urls": [
+        "https://github.com/smatkovi/treize-models/releases/download/ear-en-v1/phonemizer-en-q4.onnx",
+        "https://github.com/smatkovi/treize-models/releases/download/ear-en-v1/vocab.json"
+      ],
+      "sizes": [
+        89751130,
+        509
+      ],
+      "sha256s": [
+        "fabed61bd045cebb0e4ead2acfe154ec0ea46e3c66b2fca61ee4dab0c5e44e93",
+        "f8fb8fa1768ddf44c3ba04248be4dce226a7d9779bef329a825ba572720eb388"
+      ],
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/onnx-community/wav2vec2-ljspeech-gruut-ONNX"
+    }
+  ],
+  "voices": [
+    {
+      "name": "en_US-kristin-medium",
+      "title": "English voice (Kristin, medium)",
+      "rank": 1,
+      "min_ram_mb": 1500,
+      "size": 63536347,
+      "sha256": "5849957f929cbf720c258f8458692d6103fff2f0e3d3b19c8259474bb06a18d4",
+      "urls": [
+        "https://github.com/smatkovi/treize-models/releases/download/voice-en-v1/en_US-kristin-medium.onnx",
+        "https://github.com/smatkovi/treize-models/releases/download/voice-en-v1/en_US-kristin-medium.onnx.json"
+      ],
+      "sizes": [
+        63531379,
+        4968
+      ],
+      "sha256s": [
+        "5849957f929cbf720c258f8458692d6103fff2f0e3d3b19c8259474bb06a18d4",
+        "5681426d4aead22195de70531eeeeddb46493cfaffc5764b2ea3db73428b651c"
+      ],
+      "license": "Public domain (LibriVox dataset), MIT (Piper)",
+      "source": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/kristin/medium"
+    }
+  ],
+  "stts": [
+    {
+      "name": "ggml-base-q5_1",
+      "title": "Whisper base (q5_1)",
+      "rank": 1,
+      "min_ram_mb": 1500,
+      "size": 59707625,
+      "sha256": "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898",
+      "urls": [
+        "https://github.com/smatkovi/treize-models/releases/download/stt-v1/ggml-base-q5_1.bin"
+      ],
+      "sizes": [
+        59707625
+      ],
+      "sha256s": [
+        "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898"
+      ],
+      "license": "MIT",
+      "source": "https://huggingface.co/ggerganov/whisper.cpp"
+    },
+    {
+      "name": "ggml-small-q5_1",
+      "title": "Whisper small (q5_1)",
+      "rank": 2,
+      "min_ram_mb": 1500,
+      "size": 190085487,
+      "sha256": "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb",
+      "urls": [
+        "https://github.com/smatkovi/treize-models/releases/download/stt-v1/ggml-small-q5_1.bin"
+      ],
+      "sizes": [
+        190085487
+      ],
+      "sha256s": [
+        "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb"
+      ],
+      "license": "MIT",
+      "source": "https://huggingface.co/ggerganov/whisper.cpp"
+    }
+  ]
+}

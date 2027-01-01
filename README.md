@@ -30,6 +30,13 @@ Piper model that reads the sentences, under `voices`; the fourth is the
 speech recogniser of the chat, under `stts`. All are fetched the same way
 as the language model.
 
+## English
+
+`manifest-en.json` is the same list for an English-learning sibling of the
+app. It shares the language model and the speech recogniser and brings its
+own ear (release `ear-en-v1`, 86 MB, Apache-2.0) and voice (release
+`voice-en-v1`, en_US-kristin-medium, 61 MB, public-domain data).
+
 ## manifest.json
 
 ```
