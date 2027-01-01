@@ -12,6 +12,7 @@ leaves the phone: the model runs locally through llama.cpp.
 | Name | Parts | Size | Needs | Licence |
 | --- | --- | ---: | --- | --- |
 | Gemma 4 E2B it, QAT, Unsloth Dynamic Q4_K_XL | 2 | 2.62 GB | 6 GB phone (MemTotal ≥ 5.4 GB), ARMv8.2 with dotprod and fp16 | Apache-2.0 |
+| Gemma 4 E4B it, QAT, Unsloth Dynamic Q4_K_XL (release `llm-e4b-v1`) | 3 | 4.22 GB | 6 GB phone with 2.9 GB to spare, same CPU | Apache-2.0 |
 
 The parts were made with `llama-gguf-split --split-max-size 1900M` and are
 byte-for-byte what Unsloth published; llama.cpp opens the first part and

@@ -2,10 +2,42 @@
   "version": 1,
   "models": [
     {
+      "name": "gemma-4-E4B-it-qat-UD-Q4_K_XL",
+      "title": "Gemma 4 E4B (QAT, Q4)",
+      "rank": 1,
+      "min_ram_mb": 5000,
+      "cpu": [
+        "dotprod",
+        "fp16"
+      ],
+      "size": 4215709312,
+      "sha256": "df0fd4ee07072c607c29a0a1cb4f98918426cca12f45a2776bdd6ee6d09a4de3",
+      "urls": [
+        "https://github.com/smatkovi/treize-models/releases/download/llm-e4b-v1/gemma-4-E4B-it-qat-UD-Q4_K_XL-00001-of-00003.gguf",
+        "https://github.com/smatkovi/treize-models/releases/download/llm-e4b-v1/gemma-4-E4B-it-qat-UD-Q4_K_XL-00002-of-00003.gguf",
+        "https://github.com/smatkovi/treize-models/releases/download/llm-e4b-v1/gemma-4-E4B-it-qat-UD-Q4_K_XL-00003-of-00003.gguf"
+      ],
+      "sizes": [
+        1616725856,
+        1888981312,
+        710002144
+      ],
+      "sha256s": [
+        "7e0bab9dc15f62d5a151f41b464209dda3381d9e70ba456568d1227a69a77f6a",
+        "ee2f8246cbd4c2e6632e316459bc75d3de7e3faf5f06f4c6ff7200b040d89a79",
+        "994c4f932fd63d27ce508f96aaa66620e93bfccd19e5c7b708d3fb7ab58177a3"
+      ],
+      "template": "gemma4",
+      "thinking_token": "<|channel>",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF",
+      "base": "https://huggingface.co/google/gemma-4-E4B-it"
+    },
+    {
       "name": "gemma-4-E2B-it-qat-UD-Q4_K_XL",
       "title": "Gemma 4 E2B (Q4_K_XL)",
-      "rank": 1,
-      "min_ram_mb": 5400,
+      "rank": 2,
+      "min_ram_mb": 5000,
       "cpu": [
         "dotprod",
         "fp16"
